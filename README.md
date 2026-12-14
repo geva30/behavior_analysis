@@ -1,5 +1,3 @@
-> **Draft for human review.** Not yet sent to candidates.
-
 # Process behaviour assignment
 
 You have synthetic process telemetry from a fleet of 30 Linux machines. Each machine runs one stable workload for the whole recording, but the workloads are not labelled. The same process chain can be normal on one kind of machine and suspicious on another.
